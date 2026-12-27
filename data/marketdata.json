@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T19:14:45Z",
+  "generated_at_utc": "2026-12-27T22:56:02Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -9,17 +9,13 @@
     {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0704,
-      "close_d1": 1.070297,
+      "price": 1.070091,
+      "close_d1": 1.067464,
       "pip_size": 0.0001,
-      "change_raw": 0.000103,
-      "change_pts": 1.0,
-      "change_pct": 9.612e-05,
+      "change_raw": 0.002627,
+      "change_pts": 26.3,
+      "change_pct": 0.00246121,
       "daily_7d": [
-        {
-          "date": "2026-12-16",
-          "close": 1.075963
-        },
         {
           "date": "2026-12-17",
           "close": 1.067168
@@ -43,6 +39,10 @@
         {
           "date": "2026-12-24",
           "close": 1.067464
+        },
+        {
+          "date": "2026-12-27",
+          "close": 1.070091
         }
       ],
       "vol_annual": 0.05854254,
@@ -54,17 +54,13 @@
     {
       "symbol": "USDJPY=X",
       "name": "USD/JPY",
-      "price": 161.8,
-      "close_d1": 161.608994,
+      "price": 161.860992,
+      "close_d1": 161.809006,
       "pip_size": 0.01,
-      "change_raw": 0.191006,
-      "change_pts": 19.1,
-      "change_pct": 0.0011819,
+      "change_raw": 0.051987,
+      "change_pts": 5.2,
+      "change_pct": 0.00032128,
       "daily_7d": [
-        {
-          "date": "2026-12-16",
-          "close": 161.792999
-        },
         {
           "date": "2026-12-17",
           "close": 162.143997
@@ -88,6 +84,10 @@
         {
           "date": "2026-12-24",
           "close": 161.809006
+        },
+        {
+          "date": "2026-12-27",
+          "close": 161.860992
         }
       ],
       "vol_annual": 0.0765589,
@@ -99,12 +99,12 @@
     {
       "symbol": "GBPUSD=X",
       "name": "GBP/USD",
-      "price": 1.27964,
+      "price": 1.279951,
       "close_d1": 1.275022,
       "pip_size": 0.0001,
-      "change_raw": 0.004617,
-      "change_pts": 46.2,
-      "change_pct": 0.00362137,
+      "change_raw": 0.004929,
+      "change_pts": 49.3,
+      "change_pct": 0.00386549,
       "daily_7d": [
         {
           "date": "2026-12-17",
@@ -132,7 +132,7 @@
         },
         {
           "date": "2026-12-27",
-          "close": 1.27964
+          "close": 1.279951
         }
       ],
       "vol_annual": 0.06320648,
@@ -144,17 +144,13 @@
     {
       "symbol": "USDCHF=X",
       "name": "USD/CHF",
-      "price": 0.8625,
-      "close_d1": 0.86484,
+      "price": 0.86267,
+      "close_d1": 0.86542,
       "pip_size": 0.0001,
-      "change_raw": -0.00234,
-      "change_pts": -23.4,
-      "change_pct": -0.00270567,
+      "change_raw": -0.00275,
+      "change_pts": -27.5,
+      "change_pct": -0.00317762,
       "daily_7d": [
-        {
-          "date": "2026-12-16",
-          "close": 0.86801
-        },
         {
           "date": "2026-12-17",
           "close": 0.87263
@@ -178,6 +174,10 @@
         {
           "date": "2026-12-24",
           "close": 0.86542
+        },
+        {
+          "date": "2026-12-27",
+          "close": 0.86267
         }
       ],
       "vol_annual": 0.07016661,
@@ -189,12 +189,12 @@
     {
       "symbol": "AUDUSD=X",
       "name": "AUD/USD",
-      "price": 0.652571,
+      "price": 0.651466,
       "close_d1": 0.650313,
       "pip_size": 0.0001,
-      "change_raw": 0.002258,
-      "change_pts": 22.6,
-      "change_pct": 0.00347172,
+      "change_raw": 0.001152,
+      "change_pts": 11.5,
+      "change_pct": 0.00177206,
       "daily_7d": [
         {
           "date": "2026-12-17",
@@ -222,7 +222,7 @@
         },
         {
           "date": "2026-12-27",
-          "close": 0.652571
+          "close": 0.651466
         }
       ],
       "vol_annual": 0.0799429,
@@ -234,12 +234,12 @@
     {
       "symbol": "USDCAD=X",
       "name": "USD/CAD",
-      "price": 1.4342,
+      "price": 1.4338,
       "close_d1": 1.43667,
       "pip_size": 0.0001,
-      "change_raw": -0.00247,
-      "change_pts": -24.7,
-      "change_pct": -0.00171918,
+      "change_raw": -0.00287,
+      "change_pts": -28.7,
+      "change_pct": -0.00199765,
       "daily_7d": [
         {
           "date": "2026-12-17",
@@ -267,7 +267,7 @@
         },
         {
           "date": "2026-12-27",
-          "close": 1.4342
+          "close": 1.4338
         }
       ],
       "vol_annual": 0.04327739,
@@ -279,12 +279,12 @@
     {
       "symbol": "NZDUSD=X",
       "name": "NZD/USD",
-      "price": 0.539899,
+      "price": 0.539113,
       "close_d1": 0.537721,
       "pip_size": 0.0001,
-      "change_raw": 0.002177,
-      "change_pts": 21.8,
-      "change_pct": 0.00404923,
+      "change_raw": 0.001391,
+      "change_pts": 13.9,
+      "change_pct": 0.00258772,
       "daily_7d": [
         {
           "date": "2026-12-17",
@@ -312,7 +312,7 @@
         },
         {
           "date": "2026-12-27",
-          "close": 0.539899
+          "close": 0.539113
         }
       ],
       "vol_annual": 0.08276123,
@@ -324,17 +324,13 @@
     {
       "symbol": "EURJPY=X",
       "name": "EUR/JPY",
-      "price": 172.8,
-      "close_d1": 172.940002,
+      "price": 173.167999,
+      "close_d1": 172.684998,
       "pip_size": 0.01,
-      "change_raw": -0.140002,
-      "change_pts": -14.0,
-      "change_pct": -0.00080954,
+      "change_raw": 0.483002,
+      "change_pts": 48.3,
+      "change_pct": 0.00279701,
       "daily_7d": [
-        {
-          "date": "2026-12-16",
-          "close": 174.080994
-        },
         {
           "date": "2026-12-17",
           "close": 173.031006
@@ -358,6 +354,10 @@
         {
           "date": "2026-12-24",
           "close": 172.684998
+        },
+        {
+          "date": "2026-12-27",
+          "close": 173.167999
         }
       ],
       "vol_annual": 0.06236756,
@@ -369,12 +369,12 @@
     {
       "symbol": "GBPJPY=X",
       "name": "GBP/JPY",
-      "price": 206.768005,
+      "price": 206.897003,
       "close_d1": 206.268997,
       "pip_size": 0.01,
-      "change_raw": 0.499008,
-      "change_pts": 49.9,
-      "change_pct": 0.00241921,
+      "change_raw": 0.628006,
+      "change_pts": 62.8,
+      "change_pct": 0.0030446,
       "daily_7d": [
         {
           "date": "2026-12-17",
@@ -402,7 +402,7 @@
         },
         {
           "date": "2026-12-27",
-          "close": 206.768005
+          "close": 206.897003
         }
       ],
       "vol_annual": 0.06658669,
@@ -414,17 +414,13 @@
     {
       "symbol": "EURGBP=X",
       "name": "EUR/GBP",
-      "price": 0.8361,
-      "close_d1": 0.83631,
+      "price": 0.83585,
+      "close_d1": 0.83706,
       "pip_size": 0.0001,
-      "change_raw": -0.00021,
-      "change_pts": -2.1,
-      "change_pct": -0.00025114,
+      "change_raw": -0.00121,
+      "change_pts": -12.1,
+      "change_pct": -0.0014455,
       "daily_7d": [
-        {
-          "date": "2026-12-16",
-          "close": 0.83791
-        },
         {
           "date": "2026-12-17",
           "close": 0.83628
@@ -448,6 +444,10 @@
         {
           "date": "2026-12-24",
           "close": 0.83706
+        },
+        {
+          "date": "2026-12-27",
+          "close": 0.83585
         }
       ],
       "vol_annual": 0.03554435,
@@ -459,12 +459,12 @@
     {
       "symbol": "AUDJPY=X",
       "name": "AUD/JPY",
-      "price": 105.32,
+      "price": 105.265999,
       "close_d1": 105.203003,
       "pip_size": 0.01,
-      "change_raw": 0.116997,
-      "change_pts": 11.7,
-      "change_pct": 0.0011121,
+      "change_raw": 0.062996,
+      "change_pts": 6.3,
+      "change_pct": 0.0005988,
       "daily_7d": [
         {
           "date": "2026-12-17",
@@ -492,7 +492,7 @@
         },
         {
           "date": "2026-12-27",
-          "close": 105.32
+          "close": 105.265999
         }
       ],
       "vol_annual": 0.08317464,
@@ -504,12 +504,12 @@
     {
       "symbol": "NZDJPY=X",
       "name": "NZD/JPY",
-      "price": 86.880997,
+      "price": 87.111,
       "close_d1": 86.975998,
       "pip_size": 0.01,
-      "change_raw": -0.095001,
-      "change_pts": -9.5,
-      "change_pct": -0.00109227,
+      "change_raw": 0.135002,
+      "change_pts": 13.5,
+      "change_pct": 0.00155218,
       "daily_7d": [
         {
           "date": "2026-12-17",
@@ -537,7 +537,7 @@
         },
         {
           "date": "2026-12-27",
-          "close": 86.880997
+          "close": 87.111
         }
       ],
       "vol_annual": 0.08164143,
@@ -549,17 +549,13 @@
     {
       "symbol": "CADJPY=X",
       "name": "CAD/JPY",
-      "price": 112.858,
-      "close_d1": 112.665001,
+      "price": 112.806999,
+      "close_d1": 112.612,
       "pip_size": 0.01,
-      "change_raw": 0.192999,
-      "change_pts": 19.3,
-      "change_pct": 0.00171303,
+      "change_raw": 0.195,
+      "change_pts": 19.5,
+      "change_pct": 0.00173161,
       "daily_7d": [
-        {
-          "date": "2026-12-16",
-          "close": 112.171997
-        },
         {
           "date": "2026-12-17",
           "close": 111.978996
@@ -583,6 +579,10 @@
         {
           "date": "2026-12-24",
           "close": 112.612
+        },
+        {
+          "date": "2026-12-27",
+          "close": 112.806999
         }
       ],
       "vol_annual": 0.07006386,
@@ -594,12 +594,12 @@
     {
       "symbol": "CHFJPY=X",
       "name": "CHF/JPY",
-      "price": 187.050003,
+      "price": 187.182007,
       "close_d1": 186.927002,
       "pip_size": 0.01,
-      "change_raw": 0.123001,
-      "change_pts": 12.3,
-      "change_pct": 0.00065802,
+      "change_raw": 0.255005,
+      "change_pts": 25.5,
+      "change_pct": 0.0013642,
       "daily_7d": [
         {
           "date": "2026-12-17",
@@ -627,7 +627,7 @@
         },
         {
           "date": "2026-12-27",
-          "close": 187.050003
+          "close": 187.182007
         }
       ],
       "vol_annual": 0.06659994,
@@ -639,12 +639,12 @@
     {
       "symbol": "EURAUD=X",
       "name": "EUR/AUD",
-      "price": 1.6395,
+      "price": 1.64282,
       "close_d1": 1.64123,
       "pip_size": 0.0001,
-      "change_raw": -0.00173,
-      "change_pts": -17.3,
-      "change_pct": -0.00105407,
+      "change_raw": 0.00159,
+      "change_pts": 15.9,
+      "change_pct": 0.00096879,
       "daily_7d": [
         {
           "date": "2026-12-17",
@@ -672,7 +672,7 @@
         },
         {
           "date": "2026-12-27",
-          "close": 1.6395
+          "close": 1.64282
         }
       ],
       "vol_annual": 0.05917093,
@@ -684,12 +684,12 @@
     {
       "symbol": "AUDNZD=X",
       "name": "AUD/NZD",
-      "price": 1.20727,
+      "price": 1.20573,
       "close_d1": 1.20941,
       "pip_size": 0.0001,
-      "change_raw": -0.00214,
-      "change_pts": -21.4,
-      "change_pct": -0.0017694,
+      "change_raw": -0.00368,
+      "change_pts": -36.8,
+      "change_pct": -0.0030428,
       "daily_7d": [
         {
           "date": "2026-12-17",
@@ -717,7 +717,7 @@
         },
         {
           "date": "2026-12-27",
-          "close": 1.20727
+          "close": 1.20573
         }
       ],
       "vol_annual": 0.04652957,
@@ -730,12 +730,16 @@
       "symbol": "USDBRL=X",
       "name": "USD/BRL",
       "price": 5.6436,
-      "close_d1": 5.6452,
+      "close_d1": 5.6582,
       "pip_size": 0.0001,
-      "change_raw": -0.0016,
-      "change_pts": -16.0,
-      "change_pct": -0.00028339,
+      "change_raw": -0.0146,
+      "change_pts": -146.0,
+      "change_pct": -0.00258029,
       "daily_7d": [
+        {
+          "date": "2026-12-16",
+          "close": 5.7812
+        },
         {
           "date": "2026-12-17",
           "close": 5.7604
@@ -759,10 +763,6 @@
         {
           "date": "2026-12-24",
           "close": 5.6452
-        },
-        {
-          "date": "2026-12-27",
-          "close": 5.6436
         }
       ],
       "vol_annual": 0.13745286,
@@ -774,17 +774,13 @@
     {
       "symbol": "EURBRL=X",
       "name": "EUR/BRL",
-      "price": 6.0448,
-      "close_d1": 6.049607,
+      "price": 6.0443,
+      "close_d1": 6.02047,
       "pip_size": 0.0001,
-      "change_raw": -0.004807,
-      "change_pts": -48.1,
-      "change_pct": -0.00079456,
+      "change_raw": 0.02383,
+      "change_pts": 238.3,
+      "change_pct": 0.00395815,
       "daily_7d": [
-        {
-          "date": "2026-12-16",
-          "close": 6.21504
-        },
         {
           "date": "2026-12-17",
           "close": 6.142506
@@ -808,6 +804,10 @@
         {
           "date": "2026-12-24",
           "close": 6.02047
+        },
+        {
+          "date": "2026-12-27",
+          "close": 6.0443
         }
       ],
       "vol_annual": 0.13167435,
@@ -819,7 +819,7 @@
     {
       "symbol": "USDCNH=X",
       "name": "USD/CNH",
-      "price": 6.68405,
+      "price": 6.6815,
       "close_d1": null,
       "pip_size": 0.0001,
       "change_raw": null,
@@ -827,8 +827,8 @@
       "change_pct": null,
       "daily_7d": [
         {
-          "date": "2026-12-25",
-          "close": 6.68405
+          "date": "2026-12-27",
+          "close": 6.6815
         }
       ],
       "vol_annual": null,
@@ -840,12 +840,12 @@
     {
       "symbol": "USDSGD=X",
       "name": "USD/SGD",
-      "price": 1.2987,
+      "price": 1.29859,
       "close_d1": 1.30111,
       "pip_size": 0.0001,
-      "change_raw": -0.00241,
-      "change_pts": -24.1,
-      "change_pct": -0.00185231,
+      "change_raw": -0.00252,
+      "change_pts": -25.2,
+      "change_pct": -0.00193687,
       "daily_7d": [
         {
           "date": "2026-12-17",
@@ -873,7 +873,7 @@
         },
         {
           "date": "2026-12-27",
-          "close": 1.2987
+          "close": 1.29859
         }
       ],
       "vol_annual": 0.03636533,
@@ -975,12 +975,12 @@
     {
       "symbol": "USDZAR=X",
       "name": "USD/ZAR",
-      "price": 17.7335,
+      "price": 17.7337,
       "close_d1": 17.780001,
       "pip_size": 0.0001,
-      "change_raw": -0.046501,
-      "change_pts": -465.0,
-      "change_pct": -0.00261536,
+      "change_raw": -0.046301,
+      "change_pts": -463.0,
+      "change_pct": -0.0026041,
       "daily_7d": [
         {
           "date": "2026-12-17",
@@ -1008,7 +1008,7 @@
         },
         {
           "date": "2026-12-27",
-          "close": 17.7335
+          "close": 17.7337
         }
       ],
       "vol_annual": 0.11037239,
