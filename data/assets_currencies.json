@@ -1,0 +1,216 @@
+{
+  "assets": [
+    {
+      "id": "eur-usd",
+      "symbol": "EURUSD=X",
+      "name": "EUR/USD",
+      "displaySymbol": "EUR/USD",
+      "sector": "g10-majors",
+      "sectorOrder": 1,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "usd-jpy",
+      "symbol": "USDJPY=X",
+      "name": "USD/JPY",
+      "displaySymbol": "USD/JPY",
+      "sector": "g10-majors",
+      "sectorOrder": 1,
+      "order": 2,
+      "decimals": 2
+    },
+    {
+      "id": "gbp-usd",
+      "symbol": "GBPUSD=X",
+      "name": "GBP/USD",
+      "displaySymbol": "GBP/USD",
+      "sector": "g10-majors",
+      "sectorOrder": 1,
+      "order": 3,
+      "decimals": 2
+    },
+    {
+      "id": "usd-chf",
+      "symbol": "USDCHF=X",
+      "name": "USD/CHF",
+      "displaySymbol": "USD/CHF",
+      "sector": "g10-majors",
+      "sectorOrder": 1,
+      "order": 4,
+      "decimals": 2
+    },
+    {
+      "id": "aud-usd",
+      "symbol": "AUDUSD=X",
+      "name": "AUD/USD",
+      "displaySymbol": "AUD/USD",
+      "sector": "g10-majors",
+      "sectorOrder": 1,
+      "order": 5,
+      "decimals": 2
+    },
+    {
+      "id": "usd-cad",
+      "symbol": "USDCAD=X",
+      "name": "USD/CAD",
+      "displaySymbol": "USD/CAD",
+      "sector": "g10-majors",
+      "sectorOrder": 1,
+      "order": 6,
+      "decimals": 2
+    },
+    {
+      "id": "nzd-usd",
+      "symbol": "NZDUSD=X",
+      "name": "NZD/USD",
+      "displaySymbol": "NZD/USD",
+      "sector": "g10-majors",
+      "sectorOrder": 1,
+      "order": 7,
+      "decimals": 2
+    },
+
+    {
+      "id": "eur-jpy",
+      "symbol": "EURJPY=X",
+      "name": "EUR/JPY",
+      "displaySymbol": "EUR/JPY",
+      "sector": "g10-crosses",
+      "sectorOrder": 2,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "gbp-jpy",
+      "symbol": "GBPJPY=X",
+      "name": "GBP/JPY",
+      "displaySymbol": "GBP/JPY",
+      "sector": "g10-crosses",
+      "sectorOrder": 2,
+      "order": 2,
+      "decimals": 2
+    },
+    {
+      "id": "eur-gbp",
+      "symbol": "EURGBP=X",
+      "name": "EUR/GBP",
+      "displaySymbol": "EUR/GBP",
+      "sector": "g10-crosses",
+      "sectorOrder": 2,
+      "order": 3,
+      "decimals": 2
+    },
+    {
+      "id": "aud-jpy",
+      "symbol": "AUDJPY=X",
+      "name": "AUD/JPY",
+      "displaySymbol": "AUD/JPY",
+      "sector": "g10-crosses",
+      "sectorOrder": 2,
+      "order": 4,
+      "decimals": 2
+    },
+    {
+      "id": "nzd-jpy",
+      "symbol": "NZDJPY=X",
+      "name": "NZD/JPY",
+      "displaySymbol": "NZD/JPY",
+      "sector": "g10-crosses",
+      "sectorOrder": 2,
+      "order": 5,
+      "decimals": 2
+    },
+    {
+      "id": "cad-jpy",
+      "symbol": "CADJPY=X",
+      "name": "CAD/JPY",
+      "displaySymbol": "CAD/JPY",
+      "sector": "g10-crosses",
+      "sectorOrder": 2,
+      "order": 6,
+      "decimals": 2
+    },
+    {
+      "id": "chf-jpy",
+      "symbol": "CHFJPY=X",
+      "name": "CHF/JPY",
+      "displaySymbol": "CHF/JPY",
+      "sector": "g10-crosses",
+      "sectorOrder": 2,
+      "order": 7,
+      "decimals": 2
+    },
+
+    {
+      "id": "usd-brl",
+      "symbol": "USDBRL=X",
+      "name": "USD/BRL",
+      "displaySymbol": "USD/BRL",
+      "sector": "emfx",
+      "sectorOrder": 3,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "eur-brl",
+      "symbol": "EURBRL=X",
+      "name": "EUR/BRL",
+      "displaySymbol": "EUR/BRL",
+      "sector": "emfx",
+      "sectorOrder": 3,
+      "order": 2,
+      "decimals": 2
+    },
+    {
+      "id": "usd-cnh",
+      "symbol": "USDCNH=X",
+      "name": "USD/CNH",
+      "displaySymbol": "USD/CNH",
+      "sector": "emfx",
+      "sectorOrder": 3,
+      "order": 3,
+      "decimals": 2
+    },
+    {
+      "id": "usd-sgd",
+      "symbol": "USDSGD=X",
+      "name": "USD/SGD",
+      "displaySymbol": "USD/SGD",
+      "sector": "emfx",
+      "sectorOrder": 3,
+      "order": 4,
+      "decimals": 2
+    },
+    {
+      "id": "usd-hkd",
+      "symbol": "USDHKD=X",
+      "name": "USD/HKD",
+      "displaySymbol": "USD/HKD",
+      "sector": "emfx",
+      "sectorOrder": 3,
+      "order": 5,
+      "decimals": 2
+    },
+    {
+      "id": "usd-inr",
+      "symbol": "USDINR=X",
+      "name": "USD/INR",
+      "displaySymbol": "USD/INR",
+      "sector": "emfx",
+      "sectorOrder": 3,
+      "order": 6,
+      "decimals": 2
+    },
+    {
+      "id": "usd-zar",
+      "symbol": "USDZAR=X",
+      "name": "USD/ZAR",
+      "displaySymbol": "USD/ZAR",
+      "sector": "emfx",
+      "sectorOrder": 3,
+      "order": 7,
+      "decimals": 2
+    }
+  ]
+}
